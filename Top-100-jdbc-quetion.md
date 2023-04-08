@@ -1,4 +1,4 @@
-**# Top 100 jdbc quetion**
+****# Top 100 jdbc quetion****
 1. What is JDBC?# 
 2. What is the present & initial version of java?
 3. What is the difference between JDBC & ODBC?
